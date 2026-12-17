@@ -6,13 +6,26 @@ Um repositório dedicado ao estudo, à implementação e à exploração de estr
 
 ```text
 data-structures-lab/
-├── trees/
-├── linked-lists/
-├── stacks/
-├── queues/
-├── hash-tables/
-├── heaps/
-└── graphs/
+├── graphs
+│   └── README.md
+├── hash-tables
+│   └── README.md
+├── heaps
+│   └── README.md
+├── linked-lists
+│   └── README.md
+├── queues
+│   └── README.md
+├── README.md
+├── stacks
+│   └── README.md
+└── trees
+    ├── Apostila-Árvore-Binária.pdf
+    ├── app
+    ├── BinaryTree.cpp
+    ├── BinaryTree.h
+    ├── main.cpp
+    └── README.md
 ```
 
 ## 🎯 Objetivos
@@ -42,13 +55,26 @@ A learning repository dedicated to studying, implementing, and exploring data st
 
 ```text
 data-structures-lab/
-├── trees/
-├── linked-lists/
-├── stacks/
-├── queues/
-├── hash-tables/
-├── heaps/
-└── graphs/
+├── graphs
+│   └── README.md
+├── hash-tables
+│   └── README.md
+├── heaps
+│   └── README.md
+├── linked-lists
+│   └── README.md
+├── queues
+│   └── README.md
+├── README.md
+├── stacks
+│   └── README.md
+└── trees
+    ├── Apostila-Árvore-Binária.pdf
+    ├── app
+    ├── BinaryTree.cpp
+    ├── BinaryTree.h
+    ├── main.cpp
+    └── README.md
 ```
 
 ## 🎯 Goals
